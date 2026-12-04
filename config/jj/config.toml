@@ -26,6 +26,34 @@ private-commits = "private()"
 "diff removed token" = { fg = "bright red", bg = "#400000", underline = false }
 "diff added token" = { fg = "bright green", bg = "#003000", underline = false }
 
+# Color graph lines
+"graph" = { dim = true }
+"graph node" = { dim = false }
+"graph line0" = "#ffffff" # White
+"graph line1" = "#ffb0b0" # Red
+"graph line2" = "#ffffb0" # Yellow
+"graph line3" = "#b0ffb0" # Green
+"graph line4" = "#b0ffff" # Cyan
+"graph line5" = "#b0b0ff" # Blue
+"graph line6" = "#ffb0ff" # Magenta
+"graph line7" = "#ff8080" # Bright Red
+"graph line8" = "#ffff80" # Bright Yellow
+"graph line9" = "#80ff80" # Bright Green
+"graph line10" = "#80ffff" # Bright Cyan
+"graph line11" = "#8080ff" # Bright Blue
+"graph line0 node immutable" = "#ffffff" # White
+"graph line1 node immutable" = "#ffb0b0" # Red
+"graph line2 node immutable" = "#ffffb0" # Yellow
+"graph line3 node immutable" = "#b0ffb0" # Green
+"graph line4 node immutable" = "#b0ffff" # Cyan
+"graph line5 node immutable" = "#b0b0ff" # Blue
+"graph line6 node immutable" = "#ffb0ff" # Magenta
+"graph line7 node immutable" = "#ff8080" # Bright Red
+"graph line8 node immutable" = "#ffff80" # Bright Yellow
+"graph line9 node immutable" = "#80ff80" # Bright Green
+"graph line10 node immutable" = "#80ffff" # Bright Cyan
+"graph line11 node immutable" = "#8080ff" # Bright Blue
+
 [fix.tools.rustfmt]
 command = ["rustfmt", "--emit", "stdout"]
 patterns = ["glob:**/*.rs"]
