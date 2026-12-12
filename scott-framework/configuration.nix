@@ -1,6 +1,9 @@
 { pkgs, ... }:
 {
-  imports = [ ./hardware-configuration.nix ];
+  imports = [
+    ./hardware-configuration.nix
+    ./windows.nix
+  ];
 
   # Install additional fonts
   fonts.packages = with pkgs; [
