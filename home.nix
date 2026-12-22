@@ -51,6 +51,7 @@ in
       awscli2
       bat
       beamPackages.erlang
+      claude-code
       difftastic
       discord
       dua
