@@ -7,6 +7,7 @@ email = "scott.sudharsan@gmail.com"
 [ui]
 default-command = "log"
 pager = ["less", "-FRXx4"]
+editor = ["hx", "+$line"]
 diff-formatter = ":git"
 diff-editor = ":builtin"
 log-synthetic-elided-nodes = true
